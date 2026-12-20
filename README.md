@@ -6,6 +6,14 @@ SaltSafe helps Indian families spot **duplicate active ingredients ("salts")**, 
 
 ---
 
+## Live Deployment (Vercel + Neon)
+
+- **Web App:** https://saltsafe-ai-web-mu.vercel.app
+- **Sign In:** https://saltsafe-ai-web-mu.vercel.app/login (click **Try Demo Account**, or use `demo@saltsafe.app` / `Demo@1234`)
+- **API:** https://saltsafe-ai-api-theta.vercel.app (Health check: https://saltsafe-ai-api-theta.vercel.app/health)
+
+---
+
 ## Tech Stack
 
 - **Monorepo:** npm workspaces (`apps/api`, `apps/web`) + `docker-compose.yml`
