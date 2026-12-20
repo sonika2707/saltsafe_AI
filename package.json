@@ -1,0 +1,19 @@
+{
+  "name": "saltsafe",
+  "version": "1.0.0",
+  "private": true,
+  "workspaces": [
+    "apps/api",
+    "apps/web"
+  ],
+  "scripts": {
+    "dev:api": "npm run start:dev --workspace=apps/api",
+    "dev:web": "npm run dev --workspace=apps/web",
+    "build": "npm run build --workspace=apps/api && npm run build --workspace=apps/web",
+    "seed": "npm run seed --workspace=apps/api",
+    "test": "npm test --workspace=apps/api && npm test --workspace=apps/web",
+    "test:api": "npm test --workspace=apps/api",
+    "test:e2e": "npm run test:e2e --workspace=apps/api",
+    "test:web": "npm test --workspace=apps/web"
+  }
+}

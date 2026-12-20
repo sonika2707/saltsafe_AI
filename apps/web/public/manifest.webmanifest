@@ -1,0 +1,17 @@
+{
+  "name": "SaltSafe — Family Medicine Safety",
+  "short_name": "SaltSafe",
+  "description": "AI medicine-safety companion for Indian families",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#f8fafc",
+  "theme_color": "#0a5e4d",
+  "icons": [
+    {
+      "src": "/icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+ingredient_a,ingredient_b,type,severity,summary,source
+Aspirin,Ibuprofen,drug-drug,moderate,Ibuprofen can interfere with the antiplatelet heart-protective effect of low-dose aspirin and increase stomach irritation or bleeding risk.,FDA Drug Safety Communication / DailyMed Aspirin & Ibuprofen Labeling
+Warfarin,Aspirin,drug-drug,major,Taking aspirin together with warfarin significantly increases the risk of serious gastrointestinal and systemic bleeding.,DailyMed Warfarin Prescribing Information
+Warfarin,Ibuprofen,drug-drug,major,NSAIDs such as ibuprofen combined with warfarin markedly increase the risk of serious gastrointestinal bleeding.,DailyMed Warfarin Prescribing Information
+Warfarin,Paracetamol,drug-drug,moderate,High or regular doses of paracetamol can enhance the blood-thinning effect of warfarin and raise INR.,NHS / DailyMed Warfarin Prescribing Information
+Ciprofloxacin,Calcium Carbonate,drug-drug,moderate,Calcium supplements bind ciprofloxacin in the digestive tract and can substantially lower antibiotic absorption.,DailyMed Ciprofloxacin Prescribing Information
+Ciprofloxacin,Aluminium Hydroxide,drug-drug,moderate,Antacids containing aluminium or magnesium reduce absorption of ciprofloxacin when taken together.,DailyMed Ciprofloxacin Prescribing Information
+Metformin,Ciprofloxacin,drug-drug,moderate,Fluoroquinolone antibiotics like ciprofloxacin can cause blood sugar fluctuations when used alongside diabetes medicines such as metformin.,FDA Drug Safety Communication (Fluoroquinolones)
+Metformin,Glimepiride,drug-drug,moderate,Combining metformin with glimepiride increases the risk of low blood sugar (hypoglycemia).,DailyMed Glimepiride Prescribing Information
+Telmisartan,Ibuprofen,drug-drug,moderate,NSAIDs like ibuprofen may reduce the blood-pressure-lowering effect of telmisartan and increase kidney strain.,DailyMed Telmisartan Prescribing Information
+Telmisartan,Diclofenac Sodium,drug-drug,moderate,NSAIDs such as diclofenac may blunt the antihypertensive effect of telmisartan and raise risk of kidney injury.,DailyMed Telmisartan Prescribing Information
+Atorvastatin,Azithromycin,drug-drug,minor,Macrolide antibiotics may slightly alter statin metabolism; monitor for unusual muscle discomfort.,DailyMed Atorvastatin Prescribing Information
+Ashwagandha,Levothyroxine,herb-drug,moderate,Ashwagandha may increase thyroid hormone levels and add to the effects of levothyroxine.,NIH MedlinePlus — Ashwagandha Monograph
+Ashwagandha,Metformin,herb-drug,moderate,Ashwagandha may lower blood glucose and have an additive blood-sugar-lowering effect when combined with diabetes medicines.,NIH MedlinePlus — Ashwagandha Monograph
+Garlic,Warfarin,herb-drug,major,Garlic supplements can slow blood clotting and increase bleeding risk in people taking warfarin.,NIH NCCIH — Garlic
+Garlic,Aspirin,herb-drug,moderate,Concentrated garlic supplements may have antiplatelet effects and add to bleeding risk with aspirin.,NIH NCCIH — Garlic
+Turmeric,Warfarin,herb-drug,moderate,Concentrated turmeric/curcumin supplements may increase the blood-thinning effect of warfarin and risk of bruising or bleeding.,NIH NCCIH — Turmeric
+Turmeric,Aspirin,herb-drug,moderate,High-dose turmeric supplements may slow blood clotting and add to bleeding risk with aspirin.,NIH MedlinePlus — Turmeric Monograph
