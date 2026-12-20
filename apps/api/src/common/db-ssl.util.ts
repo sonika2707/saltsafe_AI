@@ -6,8 +6,11 @@ export function shouldUsePgSsl(databaseUrl: string): boolean {
     return true;
   }
   return (
-    !lower.includes('localhost') &&
-    !lower.includes('127.0.0.1') &&
-    !lower.includes('@postgres:')
+    lower.includes('neon.tech') ||
+    lower.includes('supabase.co') ||
+    lower.includes('supabase.com') ||
+    lower.includes('render.com') ||
+    lower.includes('amazonaws.com') ||
+    lower.includes('vercel-storage.com')
   );
 }
